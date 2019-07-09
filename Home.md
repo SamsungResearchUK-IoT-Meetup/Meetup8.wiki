@@ -3,16 +3,14 @@
 
 IoT Meetup June  6th
 
-#Part 1
-This meeting will start off with a tutorial by ‘Me’… We will be going through the setup and obtaining data from a PIR and Microwave Radar (Doppler effect) from 2 simple drivers I wrote.
+Part 1 of this meeting will start off with a tutorial by ‘Me’… We will be going through the setup and obtaining data from a PIR and Microwave Radar (Doppler effect) from 2 simple drivers I wrote.
 This sensor documentation is [here:](https://github.com/SamsungResearchUK-IoT-Meetup/projects/wiki/Sensors)
 
 The drivers are in the main repo, but also in the test directory with [test files.](https://github.com/SamsungResearchUK-IoT-Meetup/projects/tree/master/micropython/test-programs)
 
 The tutorial will go through all phases of setting up the open source hardware and software – in this case we will be using the python programming language and [micropython boards](http://pybd.io).
 
-#Part 2 
-This will be a continuation of our ongoing projects. The rest of the evening we will be working on WiFi connectivity for the boards.
+Part 2 will be a continuation of our ongoing projects. The rest of the evening we will be working on WiFi connectivity for the boards.
 
 I’d like to encourage practitioners to bring their own laptops – this workshop is all about ‘doing’ and ‘experimenting’. If you don’t have one reply to me and I can help sort a temporary one.
 
